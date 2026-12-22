@@ -37,7 +37,7 @@ Highly valuable, though somewhat contradictory.
 #### Datasets
 *Useful data*
 
-* [GTA: CW - Vehicle IDs](./guides/Datasets/HP-GoF-Levels.md)
+* [GTA: CW - Vehicle IDs](./guides/Datasets/GTA-CW_Vehicles.md)
 * [Harry Potter: Goblet of Fire - Valid Level IDs](./guides/Datasets/HP-GoF-Levels.md)
 
 ## ppsspp-cwcheat-clippy
